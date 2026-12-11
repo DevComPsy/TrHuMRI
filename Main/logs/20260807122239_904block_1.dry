@@ -1,0 +1,178 @@
+Received volume 1
+Received volume 2
+Received volume 3
+Received volume 4
+Received volume 5
+Received volume 6
+Received 6 volumes
+1Block: 
+1994739.8977; block instruction
+Trigger: 6_1994740
+1994742.0665; gameInstr 
+Trial: 1_1_1
+1994743.1006; cues
+Trial: 1_1_2
+1994746.5868; cues
+Trial: 1_1_3
+1994750.0565; cues
+Trial: 1_1_4
+1994753.5425; cues
+1994755.5944; Termination
+1994756.6453; fixation outcome
+1994759.6644; outcome ; outcomee 
+Trigger: 6_1994740
+1994764.6855; gameInstr 
+Trial: 1_2_1
+1994765.7193; cues
+
+
+INFO: PTB's Screen('Flip', 10) command seems to have missed the requested stimulus presentation deadline
+INFO: a total of 10 times out of a total of 24 flips during this session.
+
+INFO: This number is fairly accurate (and indicative of real timing problems in your own code or your system)
+INFO: if you provided requested stimulus onset times with the 'when' argument of Screen('Flip', window [, when]);
+INFO: If you called Screen('Flip', window); without the 'when' argument, this count is more of a ''mild'' indicator
+INFO: of timing behaviour than a hard reliable measurement. Large numbers may indicate problems and should at least
+INFO: deserve your closer attention. Cfe. 'help SyncTrouble', the FAQ section at www.psychtoolbox.org and the
+INFO: examples in the PDF presentation in PsychDocumentation/Psychtoolbox3-Slides.pdf for more info and timing tips.
+
+
+
+WARNING: This session of your experiment was run by you with the setting Screen('Preference', 'SkipSyncTests', 1).
+WARNING: This means that some internal self-tests and calibrations were skipped. Your stimulus presentation timing
+WARNING: may have been wrong. This is fine for development and debugging of your experiment, but for running the real
+WARNING: study, please make sure to set Screen('Preference', 'SkipSyncTests', 0) for maximum accuracy and reliability.
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('KbQueueCheck')" style="font-weight:bold">KbQueueCheck</a>
+Keyboard queue for device NaN already in use by GetChar() et al. Use of GetChar and keyboard queues is mutually exclusive!
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('getvolume', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\Task_function\getvolume.m', 4)" style="font-weight:bold">getvolume</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\Task_function\getvolume.m',4,0)">line 4</a>)
+[~, firstPress, ~,~ , ~]=KbQueueCheck;% check if trigger was pressed
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 308)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',308,0)">line 308</a>)
+        getvolume();
+} 
+uiimport('C:\Users\Kenza Kedri\Documents\GitHub\Neuroflux\Analyses\InformationGathering\Pilot\20260715135420_999block_1_log.mat',1)
+uiimport('C:\Users\Kenza Kedri\Documents\GitHub\Neuroflux\Tasks\InformationGathering\Real_time_main\logs\999\20260715135920_999block_1_log.mat',1)
+uiimport('C:\Users\Kenza Kedri\Documents\GitHub\Neuroflux\Tasks\InformationGathering\Real_time_main\logs\999\20260807121641_999block_1.mat',1)
+uiimport('C:\Users\Kenza Kedri\Documents\GitHub\Neuroflux\Analyses\InformationGathering\Pilot\20260807121641_999block_1.mat',1)
+clear all; sca; information_gathering(902,1)
+PTB-INFO: Multi-display setup in explicit multi-display mode detected. Using the following mapping:
+PTB-INFO: Screen 0 corresponds to the full Windows desktop area. Useful for stereo presentations in stereomode=4 ...
+PTB-INFO: Screen 1 corresponds to the display area of the monitor with the Windows-internal name \\.\DISPLAY1 ...
+PTB-INFO: Screen 2 corresponds to the display area of the monitor with the Windows-internal name \\.\DISPLAY2 ...
+
+PTB-INFO: Your version of Matlab 64-Bit is global system DPI aware. On Windows-8 or later, fullscreen onscreen windows will only work 
+PTB-INFO: properly timing-wise when displayed on displays with the same pixel density as your systems primary display monitor.
+PTB-INFO: For your multi-display setup the stimulus display monitor must have a DPI of (144, 144), matching that of
+PTB-INFO: your primary display monitor. Ideally you will only display on the primary display in the first place.
+PTB-INFO: Displaying on anything with a different DPI will cause mysterious visual timing problems, sync failures etc.
+PTB-INFO: Read 'help RetinaDisplay' for more info on this topic.
+
+C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main
+
+[Warning: Folders on the MATLAB path cannot have leading or trailing whitespace. Adding 'C:\Users\Kenza
+Kedri\Documents\GitHub\Information_gathering\PTB_task\Task_function' instead of '    C:\Users\Kenza
+Kedri\Documents\GitHub\Information_gathering\PTB_task\Task_function'.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('catdirs', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\private\catdirs.m', 34)" style="font-weight:bold">catdirs</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\private\catdirs.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 64)" style="font-weight:bold">addpath</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',64,0)">line 64</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 12)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',12,0)">line 12</a>)] 
+[Warning: Name is nonexistent or not a directory: C:\Users\Kenza Kedri\Documents\GitHub\Information_gathering\PTB_task\Task_function] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('path', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m', 109)" style="font-weight:bold">path</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m',109,0)">line 109</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath>doPathAddition', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 116)" style="font-weight:bold">addpath>doPathAddition</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',116,0)">line 116</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 80)" style="font-weight:bold">addpath</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',80,0)">line 80</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 12)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',12,0)">line 12</a>)] 
+[Warning: Name is nonexistent or not a directory: F:\TreasureHunt] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('path', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m', 109)" style="font-weight:bold">path</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m',109,0)">line 109</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath>doPathAddition', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 116)" style="font-weight:bold">addpath>doPathAddition</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',116,0)">line 116</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 80)" style="font-weight:bold">addpath</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',80,0)">line 80</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 13)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',13,0)">line 13</a>)] 
+[Warning: Name is nonexistent or not a directory: F:\TreasureHunt\Task_function] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('path', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m', 109)" style="font-weight:bold">path</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m',109,0)">line 109</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath>doPathAddition', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 116)" style="font-weight:bold">addpath>doPathAddition</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',116,0)">line 116</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 80)" style="font-weight:bold">addpath</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',80,0)">line 80</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 14)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',14,0)">line 14</a>)] 
+[Warning: Name is nonexistent or not a directory: C:\home\AG_Hauser\TreasureHunt\Task_function] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('path', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m', 109)" style="font-weight:bold">path</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\path.m',109,0)">line 109</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath>doPathAddition', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 116)" style="font-weight:bold">addpath>doPathAddition</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',116,0)">line 116</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('addpath', 'C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m', 80)" style="font-weight:bold">addpath</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2023b\toolbox\matlab\general\addpath.m',80,0)">line 80</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 16)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',16,0)">line 16</a>)] 
+
+
+PTB-INFO: This is Psychtoolbox-3 for Microsoft Windows, under Matlab 64-Bit (Version 3.0.19 - Build date: Feb 20 2023).
+PTB-INFO: OS support status: Windows 11 (Version 11.0) is not supported.
+PTB-INFO: Type 'PsychtoolboxVersion' for more detailed version information.
+PTB-INFO: Most parts of the Psychtoolbox distribution are licensed to you under terms of the MIT License, with
+PTB-INFO: some restrictions. See file 'License.txt' in the Psychtoolbox root folder for the exact licensing conditions.
+
+PTB-INFO: For information about paid support, support memberships and other commercial services, please type
+PTB-INFO: 'PsychPaidSupportAndServices'.
+
+
+
+PTB-INFO: Seems like Psychtoolbox is running inside a Virtual Machine? This doesn't provide sufficient
+PTB-INFO: visual stimulus timing precision for research grade visual stimulation. I will disable most
+PTB-INFO: tests and calibrations so you can at least get your scripts running for demo purposes. Other
+PTB-INFO: presentation modalities and various Psychtoolbox functions will only work with limited functionality
+PTB-INFO: and precision. Only use this for demos and simple tests, not for real experiment sessions!
+
+
+
+PTB-INFO: OpenGL-Renderer is VMware, Inc. :: Gallium 0.4 on softpipe :: 3.0 Mesa 17.1.3
+PTB-INFO: VBL startline = 1234 , VBL Endline = 1439
+PTB-INFO: Measured monitor refresh interval from beamposition = 16.681853 ms [59.945379 Hz].
+PTB-INFO: Will use beamposition query for accurate Flip time stamping.
+PTB-INFO: Measured monitor refresh interval from VBLsync = 15.641200 ms [63.933714 Hz]. (2 valid samples taken, stddev=2.543463 ms.)
+PTB-INFO: Reported monitor refresh interval from operating system = 16.949153 ms [59.000000 Hz].
+PTB-INFO: Small deviations between reported values are normal and no reason to worry.
+PTB-INFO: ==============================================================================================================================
+PTB-INFO: WINDOWS DWM DESKTOP COMPOSITOR IS ACTIVE. On this Windows-10 or later system, Psychtoolbox can no longer reliably detect if
+PTB-INFO: this will cause trouble for timing and integrity of visual stimuli or not. You might be just fine, or you could be in trouble.
+PTB-INFO: Use external measurement equipment and independent procedures to verify reliability of timing if you care about proper timing.
+PTB-INFO: ==============================================================================================================================
+
+WARNING: Couldn't compute a reliable estimate of monitor refresh interval! Trouble with VBL syncing?!?
+
+
+----- ! PTB - ERROR: SYNCHRONIZATION FAILURE ! -----
+
+One or more internal checks (see Warnings above) indicate that synchronization
+of Psychtoolbox to the vertical retrace (VBL) is not working on your setup.
+
+This will seriously impair proper stimulus presentation and stimulus presentation timing!
+Please read 'help SyncTrouble' for information about how to solve or work-around the problem.
+You can force Psychtoolbox to continue, despite the severe problems, by adding the command
+Screen('Preference', 'SkipSyncTests', 1); at the top of your script, if you really know what you are doing.
+
+
+[Warning: Directory already exists.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 72)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',72,0)">line 72</a>)] 
+
+ans =
+
+  0×1 empty <a href="matlab:helpPopup double" style="font-weight:bold">double</a> column vector
+
+
+ans =
+
+  0×1 empty <a href="matlab:helpPopup double" style="font-weight:bold">double</a> column vector
+
+
+ans =
+
+  0×1 empty <a href="matlab:helpPopup double" style="font-weight:bold">double</a> column vector
+
+
+ans =
+
+  0×1 empty <a href="matlab:helpPopup double" style="font-weight:bold">double</a> column vector
+
+fine so far...
+fine so far...
+fine so far...
+fine so far...
+left y, col y: 36
+left y, col b: 44
+left b, col y: 44
+left b, col b: 36
+slider resp presented n_{games}: 40, not presented: 120
+slider term presented n_{games}: 40, not presented: 120

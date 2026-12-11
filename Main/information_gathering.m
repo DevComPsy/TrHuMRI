@@ -9,7 +9,7 @@ userID = subjectID;
 %% Basic PTB setup
 
 cd;
-%addpath '    C:\Users\Kenza Kedri\Documents\GitHub\Information_gathering\PTB_task\Task_function'
+addpath '    C:\Users\Kenza Kedri\Documents\GitHub\Information_gathering\PTB_task\Task_function'
 addpath 'F:\TreasureHunt';
 addpath 'F:\TreasureHunt\Task_function';
 addpath(genpath('C:\home\AG_Hauser\TreasureHunt'));

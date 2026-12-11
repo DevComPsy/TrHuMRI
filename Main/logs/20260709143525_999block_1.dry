@@ -1,0 +1,75 @@
+Received volume 1
+Received volume 2
+Received volume 3
+Received volume 4
+Received volume 5
+Received volume 6
+Received 6 volumes
+1Block: 
+<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',155,1)">155 </a>DrawFormattedText(window, blockText, 'center', 'center', params.general.display.text_col );
+if system_dependent('IsDebugMode')==1, dbcont; end
+518680.8786; block instruction
+Trigger: 6_518678
+if system_dependent('IsDebugMode')==1, dbstep in; end
+if system_dependent('IsDebugMode')==1, dbcont; end
+if system_dependent('IsDebugMode')==1, dbstep; end
+ttttttuser.conditions.block(block_num).GoodsAction(game_num)
+{Unable to resolve the name 'ttttttuser.conditions.block'.
+} 
+user.conditions.block(block_num).GoodsAction(game_num)
+
+ans =
+
+     1
+
+user.conditions.block(block_num).GoodsAction
+
+ans =
+
+  Columns 1 through 27
+
+     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1
+
+  Columns 28 through 40
+
+     1     1     1     1     1     1     1     1     1     1     1     1     1
+
+user.conditions.block(2).GoodsAction
+
+ans =
+
+  Columns 1 through 27
+
+     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1     1
+
+  Columns 28 through 40
+
+     1     1     1     1     1     1     1     1     1     1     1     1     1
+
+if system_dependent('IsDebugMode')==1, dbquit; end
+PTB-INFO: Enforcing script abortion and restoring desktop by executing Screen('CloseAll') now!
+PTB-INFO: Please ignore the false error message (INTERNAL PSYCHTOOLBOX ERROR) caused by this...
+
+
+INFO: PTB's Screen('Flip', 11) command seems to have missed the requested stimulus presentation deadline
+INFO: a total of 4 times out of a total of 7 flips during this session.
+
+INFO: This number is fairly accurate (and indicative of real timing problems in your own code or your system)
+INFO: if you provided requested stimulus onset times with the 'when' argument of Screen('Flip', window [, when]);
+INFO: If you called Screen('Flip', window); without the 'when' argument, this count is more of a ''mild'' indicator
+INFO: of timing behaviour than a hard reliable measurement. Large numbers may indicate problems and should at least
+INFO: deserve your closer attention. Cfe. 'help SyncTrouble', the FAQ section at www.psychtoolbox.org and the
+INFO: examples in the PDF presentation in PsychDocumentation/Psychtoolbox3-Slides.pdf for more info and timing tips.
+
+
+
+WARNING: This session of your experiment was run by you with the setting Screen('Preference', 'SkipSyncTests', 1).
+WARNING: This means that some internal self-tests and calibrations were skipped. Your stimulus presentation timing
+WARNING: may have been wrong. This is fine for development and debugging of your experiment, but for running the real
+WARNING: study, please make sure to set Screen('Preference', 'SkipSyncTests', 0) for maximum accuracy and reliability.
+
+
+WARNING: This session of your experiment was run by you with the setting Screen('Preference', 'SkipSyncTests', 1).
+WARNING: This means that some internal self-tests and calibrations were skipped. Your stimulus presentation timing
+WARNING: may have been wrong. This is fine for development and debugging of your experiment, but for running the real
+WARNING: study, please make sure to set Screen('Preference', 'SkipSyncTests', 0) for maximum accuracy and reliability.

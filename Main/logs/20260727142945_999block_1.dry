@@ -1,0 +1,227 @@
+Received volume 1
+Received volume 2
+Received volume 3
+Received volume 4
+Received volume 5
+Received volume 6
+Received 6 volumes
+1Block: 
+1051964.415; block instruction
+Trigger: 7_1051964
+1051966.5168; gameInstr 
+Trial: 1_1_1
+1051967.551; cues
+Trial: 1_1_2
+1051971.3538; cues
+Trial: 1_1_3
+1051975.107; cues
+Trial: 1_1_4
+1051978.877; cues
+1051980.9289; Termination
+1051981.9627; fixation outcome
+1051984.6821; outcome ; outcomee 
+Trigger: 7_1051964
+1051990.1699; gameInstr 
+Trial: 1_2_1
+1051991.2041; cues
+Trial: 1_2_2
+1051994.9736; cues
+Trial: 1_2_3
+1051998.7271; cues
+Trial: 1_2_4
+1052002.4799; cues
+Trial: 1_2_5
+1052006.2334; cues
+Trial: 1_2_6
+1052009.9865; cues
+Trial: 1_2_7
+1052013.7393; cues
+Trial: 1_2_8
+1052017.4925; cues
+1052021.2127; Termination
+1052022.2468; fixation outcome
+1052024.3652; outcome ; outcomee 
+Trigger: 7_1051964
+1052029.3027; gameInstr 
+Trial: 1_3_1
+1052030.3365; cues
+Trial: 1_3_2
+1052034.0734; cues
+1052036.1247; Termination
+1052037.1593; fixation outcome
+1052039.2941; outcome ; outcomee 
+Trigger: 7_1051964
+1052044.3987; gameInstr 
+Trial: 1_4_1
+1052045.4162; cues
+Trial: 1_4_2
+1052049.1859; cues
+Trial: 1_4_3
+1052052.9391; cues
+Trial: 1_4_4
+1052056.6919; cues
+Trial: 1_4_5
+1052060.4451; cues
+Trial: 1_4_6
+1052064.182; cues
+
+
+INFO: PTB's Screen('Flip', 10) command seems to have missed the requested stimulus presentation deadline
+INFO: a total of 39 times out of a total of 68 flips during this session.
+
+INFO: This number is fairly accurate (and indicative of real timing problems in your own code or your system)
+INFO: if you provided requested stimulus onset times with the 'when' argument of Screen('Flip', window [, when]);
+INFO: If you called Screen('Flip', window); without the 'when' argument, this count is more of a ''mild'' indicator
+INFO: of timing behaviour than a hard reliable measurement. Large numbers may indicate problems and should at least
+INFO: deserve your closer attention. Cfe. 'help SyncTrouble', the FAQ section at www.psychtoolbox.org and the
+INFO: examples in the PDF presentation in PsychDocumentation/Psychtoolbox3-Slides.pdf for more info and timing tips.
+
+
+
+WARNING: This session of your experiment was run by you with the setting Screen('Preference', 'SkipSyncTests', 1).
+WARNING: This means that some internal self-tests and calibrations were skipped. Your stimulus presentation timing
+WARNING: may have been wrong. This is fine for development and debugging of your experiment, but for running the real
+WARNING: study, please make sure to set Screen('Preference', 'SkipSyncTests', 0) for maximum accuracy and reliability.
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('KbQueueCheck')" style="font-weight:bold">KbQueueCheck</a>
+Keyboard queue for device NaN already in use by GetChar() et al. Use of GetChar and keyboard queues is mutually exclusive!
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('getvolume', 'C:\Users\Kenza Kedri\OneDrive - UT Cloud\Documents\GitHub\Neuroflux\Tasks\InformationGathering\Main\Task_function\getvolume.m', 4)" style="font-weight:bold">getvolume</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\OneDrive - UT Cloud\Documents\GitHub\Neuroflux\Tasks\InformationGathering\Main\Task_function\getvolume.m',4,0)">line 4</a>)
+[~, firstPress, ~,~ , ~]=KbQueueCheck;% check if trigger was pressed
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('information_gathering', 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m', 308)" style="font-weight:bold">information_gathering</a> (<a href="matlab: opentoline('C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Main\information_gathering.m',308,0)">line 308</a>)
+        getvolume();
+} 
+sca
+clear all
+clear all
+ given_cue_pos = user.grid.log
+
+given_cue_pos =
+
+  1×12 <a href="matlab:helpPopup cell" style="font-weight:bold">cell</a> array
+
+  Columns 1 through 9
+
+    {40×4 double}    {20×4 double}    {20×4 double}    {20×4 double}    {30×4 double}    {15×4 double}    {30×4 double}    {30×4 double}    {20×4 double}
+
+  Columns 10 through 12
+
+    {15×4 double}    {10×4 double}    {20×4 double}
+
+b
+
+b =
+
+     1
+
+g
+
+g =
+
+    12
+
+user.grid.log{g}
+
+ans =
+
+        1042         642           1           0
+        1072         642           1           0
+        1142         622           1           0
+        1062         622           1           0
+        1082         642           1           0
+        1052         622           1           0
+        1102         662           1           0
+        1062         572           2           0
+        1112         662           2           0
+        1152         602           2           0
+        1132         632           2           0
+        1142         612           2           0
+        1132         612           2           0
+        1082         582           2           0
+        1072         612           2           0
+        1042         592           1           1
+        1072         572           1           1
+        1062         662           1           1
+        1152         572           1           1
+        1142         602           2           1
+
+given_cue_pos = user.grid.log{g}
+
+given_cue_pos =
+
+        1042         642           1           0
+        1072         642           1           0
+        1142         622           1           0
+        1062         622           1           0
+        1082         642           1           0
+        1052         622           1           0
+        1102         662           1           0
+        1062         572           2           0
+        1112         662           2           0
+        1152         602           2           0
+        1132         632           2           0
+        1142         612           2           0
+        1132         612           2           0
+        1082         582           2           0
+        1072         612           2           0
+        1042         592           1           1
+        1072         572           1           1
+        1062         662           1           1
+        1152         572           1           1
+        1142         602           2           1
+
+1:size(given_cue_pos,1)
+
+ans =
+
+     1     2     3     4     5     6     7     8     9    10    11    12    13    14    15    16    17    18    19    20
+
+col
+{Unrecognized function or variable 'col'.
+} 
+CueColor = [params.colSp.cueCols ; params.colSp.newCueCols];
+
+CueColor
+
+CueColor =
+
+   255   229    37
+    70   243   255
+   255   247   190
+   200   251   255
+
+col = CueColor
+
+col =
+
+   255   229    37
+    70   243   255
+   255   247   190
+   200   251   255
+
+col(given_cue_pos(1,3),:)
+
+ans =
+
+   255   229    37
+
+        cue_posX = given_cue_pos(c, 1);
+{Unrecognized function or variable 'c'.
+} 
+c = 1
+
+c =
+
+     1
+
+        cue_posX = given_cue_pos(c, 1);
+        cue_posY = given_cue_pos(c, 2);
+        cue_size = params.map.cue_size;
+        cue_color = col(given_cue_pos(c, 3), :);  % Color for the cue
+        
+cue_color
+
+cue_color =
+
+   255   229    37
+

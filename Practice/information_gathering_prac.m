@@ -3,6 +3,7 @@ clear all; close all; clc
 
 cd;
 addpath(genpath('C:\Users\aleya\OneDrive\Desktop\PTB_practice - Copy'))
+addpath 'C:\Users\Kenza Kedri\Documents\GitHub\TrHuMRI\Practice\Task_function'
 [userID pract] = getPractDlg();
 %% initialize experiment
 global params user window 
@@ -22,7 +23,7 @@ if debug ==true
 else
     % Open fullscreen window for regular task execution
     screenID = max(Screen('Screens')); % Get the screen ID of the display
-    oldResolution = Screen('Resolution', screenID, 1024, 768); % Set resolution to a lower value (1024x768)
+    % oldResolution = Screen('Resolution', screenID, 1024, 768); % Set resolution to a lower value (1024x768)
     [window, windowRect] = PsychImaging('OpenWindow', screenNumber, [213 213 213], [], 32, 1);
 end
 
